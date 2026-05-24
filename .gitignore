@@ -1,0 +1,19 @@
+# Ignorar entornos virtuales
+venv/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignorar bases de datos locales
+*.db
+*.sqlite3
+
+# Ignorar configuraciones de IDE
+.vscode/
+.idea/
+
+# Ignorar archivos temporales
+*.log
+*.tmp

@@ -1,12 +1,13 @@
-from app.scrapers.noticias_scraper import obtener_noticias
-from app.scrapers.libros_scraper import obtener_libros
-#noticias = obtener_noticias()
+from app.services.busqueda import buscar_en_todas_las_paginas
 
-#for noticia in noticias:
-#    print(noticia)
+producto = input("Buscar libro:")
 
-libros = obtener_libros()
+resultados = buscar_en_todas_las_paginas(producto)
 
-for libro in libros:
-    print(libro)
-    print("-" * 50)
+if resultados:
+    for resultado in resultados:
+        print(resultado)
+        print("-" * 50)
+
+else:
+    print("No se encontraron resultados")
